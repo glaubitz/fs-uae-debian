@@ -1,3 +1,10 @@
+fs-uae (3.2.35-3) unstable; urgency=medium
+
+  * Append -std=gnu++17 to DEB_CXXFLAGS_MAINT_APPEND
+    in debian/rules (Closes: #1143656)
+
+ -- John Paul Adrian Glaubitz <glaubitz@physik.fu-berlin.de>  Fri, 18 Sep 2026 17:56:21 +0200
+
 fs-uae (3.2.35-2) unstable; urgency=medium
 
   * Switch from libfreetype6-dev to libfreetype-dev in
